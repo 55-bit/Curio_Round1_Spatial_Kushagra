@@ -1,0 +1,571 @@
+{
+  "demo": "1_map_first_10",
+  "input": "observations 0-9",
+  "output": {
+    "map": {
+      "rooms": {
+        "R0": {
+          "xy": [
+            0.01,
+            0.19
+          ],
+          "pose": [
+            0.01,
+            0.19
+          ],
+          "exits": {
+            "N": {
+              "status": "open",
+              "neighbor": "R1",
+              "inferred_neighbor": null,
+              "belief_status": "known",
+              "glimpses": [],
+              "history": [
+                {
+                  "old": "unknown",
+                  "new": "open",
+                  "t": 2,
+                  "contradicted": false
+                }
+              ]
+            }
+          }
+        },
+        "R1": {
+          "xy": [
+            0.28,
+            4.02
+          ],
+          "pose": [
+            0.28,
+            4.02
+          ],
+          "exits": {
+            "E": {
+              "status": "open",
+              "neighbor": "R2",
+              "inferred_neighbor": null,
+              "belief_status": "known",
+              "glimpses": [
+                "sofa"
+              ],
+              "history": [
+                {
+                  "old": "unknown",
+                  "new": "open",
+                  "t": 4,
+                  "contradicted": false
+                }
+              ]
+            },
+            "N": {
+              "status": "unknown",
+              "neighbor": null,
+              "inferred_neighbor": "R5",
+              "belief_status": "inferred",
+              "glimpses": [
+                "bed"
+              ],
+              "history": []
+            },
+            "S": {
+              "status": "open",
+              "neighbor": "R0",
+              "inferred_neighbor": null,
+              "belief_status": "known",
+              "glimpses": [],
+              "history": [
+                {
+                  "old": "unknown",
+                  "new": "open",
+                  "t": 2,
+                  "contradicted": false
+                }
+              ]
+            },
+            "W": {
+              "status": "unknown",
+              "neighbor": null,
+              "inferred_neighbor": null,
+              "belief_status": "inferred",
+              "glimpses": [
+                "counter",
+                "fridge"
+              ],
+              "history": []
+            }
+          }
+        },
+        "R2": {
+          "xy": [
+            4.09,
+            3.85
+          ],
+          "pose": [
+            4.09,
+            3.85
+          ],
+          "exits": {
+            "N": {
+              "status": "open",
+              "neighbor": "R4",
+              "inferred_neighbor": null,
+              "belief_status": "known",
+              "glimpses": [
+                "dining_table"
+              ],
+              "history": [
+                {
+                  "old": "unknown",
+                  "new": "open",
+                  "t": 6,
+                  "contradicted": false
+                }
+              ]
+            },
+            "W": {
+              "status": "open",
+              "neighbor": "R1",
+              "inferred_neighbor": null,
+              "belief_status": "known",
+              "glimpses": [],
+              "history": [
+                {
+                  "old": "unknown",
+                  "new": "open",
+                  "t": 4,
+                  "contradicted": false
+                }
+              ]
+            }
+          }
+        },
+        "R4": {
+          "xy": [
+            4.01,
+            7.8
+          ],
+          "pose": [
+            4.01,
+            7.8
+          ],
+          "exits": {
+            "S": {
+              "status": "open",
+              "neighbor": "R2",
+              "inferred_neighbor": null,
+              "belief_status": "known",
+              "glimpses": [
+                "sofa"
+              ],
+              "history": [
+                {
+                  "old": "unknown",
+                  "new": "open",
+                  "t": 6,
+                  "contradicted": false
+                }
+              ]
+            },
+            "W": {
+              "status": "open",
+              "neighbor": "R5",
+              "inferred_neighbor": null,
+              "belief_status": "known",
+              "glimpses": [
+                "bed"
+              ],
+              "history": [
+                {
+                  "old": "unknown",
+                  "new": "open",
+                  "t": 8,
+                  "contradicted": false
+                }
+              ]
+            }
+          }
+        },
+        "R5": {
+          "xy": [
+            -0.33,
+            8.12
+          ],
+          "pose": [
+            -0.33,
+            8.12
+          ],
+          "exits": {
+            "E": {
+              "status": "open",
+              "neighbor": "R4",
+              "inferred_neighbor": null,
+              "belief_status": "known",
+              "glimpses": [
+                "dining_table"
+              ],
+              "history": [
+                {
+                  "old": "unknown",
+                  "new": "open",
+                  "t": 8,
+                  "contradicted": false
+                }
+              ]
+            },
+            "S": {
+              "status": "unknown",
+              "neighbor": null,
+              "inferred_neighbor": "R1",
+              "belief_status": "inferred",
+              "glimpses": [],
+              "history": []
+            }
+          }
+        }
+      },
+      "objects": {
+        "mat_1": {
+          "id": "mat_1",
+          "label": "mat",
+          "location": "R0",
+          "xy": [
+            -0.16999999999999998,
+            0.47
+          ],
+          "confidence": 0.81,
+          "state": {
+            "partially_visible": false,
+            "attributes": {}
+          },
+          "relations": [],
+          "last_seen_step": 1,
+          "status": "known",
+          "history": [
+            {
+              "event": "seen",
+              "location": "R0",
+              "xy": [
+                0.010000000000000037,
+                0.79
+              ],
+              "t": 0
+            }
+          ]
+        },
+        "plant_1": {
+          "id": "plant_1",
+          "label": "plant",
+          "location": "R1",
+          "xy": [
+            1.0514527452600924,
+            4.991490178379422
+          ],
+          "confidence": 0.88,
+          "state": {
+            "partially_visible": false,
+            "attributes": {
+              "color": "green"
+            }
+          },
+          "relations": [],
+          "last_seen_step": 3,
+          "status": "known",
+          "history": [
+            {
+              "event": "seen",
+              "location": "R1",
+              "xy": [
+                1.2814527452600923,
+                4.5214901783794215
+              ],
+              "t": 2
+            }
+          ]
+        },
+        "coffee_table_1": {
+          "id": "coffee_table_1",
+          "label": "coffee_table",
+          "location": "R2",
+          "xy": [
+            4.12,
+            4.17
+          ],
+          "confidence": 0.93,
+          "state": {
+            "partially_visible": false,
+            "attributes": {}
+          },
+          "relations": [],
+          "last_seen_step": 5,
+          "status": "known",
+          "history": [
+            {
+              "event": "seen",
+              "location": "R2",
+              "xy": [
+                4.09,
+                4.15
+              ],
+              "t": 4
+            }
+          ]
+        },
+        "remote_1": {
+          "id": "remote_1",
+          "label": "remote",
+          "location": "R2",
+          "xy": [
+            4.221007691823073,
+            4.173640323726239
+          ],
+          "confidence": 0.91,
+          "state": {
+            "partially_visible": false,
+            "attributes": {}
+          },
+          "relations": [
+            [
+              "on",
+              "coffee_table_1"
+            ]
+          ],
+          "last_seen_step": 5,
+          "status": "known",
+          "history": [
+            {
+              "event": "seen",
+              "location": "R2",
+              "xy": [
+                4.1910076918230725,
+                4.153640323726239
+              ],
+              "t": 4
+            }
+          ]
+        },
+        "sofa_1": {
+          "id": "sofa_1",
+          "label": "sofa",
+          "location": "R2",
+          "xy": [
+            4.619583919457745,
+            5.070173282246875
+          ],
+          "confidence": 0.81,
+          "state": {
+            "partially_visible": false,
+            "attributes": {}
+          },
+          "relations": [],
+          "last_seen_step": 5,
+          "status": "known",
+          "history": [
+            {
+              "event": "seen",
+              "location": "R2",
+              "xy": [
+                4.589583919457745,
+                5.050173282246876
+              ],
+              "t": 4
+            }
+          ]
+        },
+        "chair_1": {
+          "id": "chair_1",
+          "label": "chair",
+          "location": "R4",
+          "xy": [
+            3.94,
+            7.7
+          ],
+          "confidence": 0.92,
+          "state": {
+            "partially_visible": false,
+            "attributes": {}
+          },
+          "relations": [],
+          "last_seen_step": 7,
+          "status": "known",
+          "history": [
+            {
+              "event": "seen",
+              "location": "R4",
+              "xy": [
+                4.01,
+                7.8
+              ],
+              "t": 6
+            }
+          ]
+        },
+        "cup_1": {
+          "id": "cup_1",
+          "label": "cup",
+          "location": "R4",
+          "xy": [
+            3.7416240456082726,
+            8.495642495546317
+          ],
+          "confidence": 0.96,
+          "state": {
+            "partially_visible": false,
+            "attributes": {
+              "color": "red"
+            }
+          },
+          "relations": [
+            [
+              "on",
+              "dining_table_1"
+            ],
+            [
+              "next_to",
+              "saucer_1"
+            ]
+          ],
+          "last_seen_step": 7,
+          "status": "known",
+          "history": [
+            {
+              "event": "seen",
+              "location": "R4",
+              "xy": [
+                3.8116240456082724,
+                8.595642495546317
+              ],
+              "t": 6
+            }
+          ]
+        },
+        "saucer_1": {
+          "id": "saucer_1",
+          "label": "saucer",
+          "location": "R4",
+          "xy": [
+            4.138375954391727,
+            8.495642495546317
+          ],
+          "confidence": 0.87,
+          "state": {
+            "partially_visible": false,
+            "attributes": {
+              "color": "white"
+            }
+          },
+          "relations": [
+            [
+              "on",
+              "dining_table_1"
+            ],
+            [
+              "next_to",
+              "cup_1"
+            ]
+          ],
+          "last_seen_step": 7,
+          "status": "known",
+          "history": [
+            {
+              "event": "seen",
+              "location": "R4",
+              "xy": [
+                4.208375954391728,
+                8.595642495546317
+              ],
+              "t": 6
+            }
+          ]
+        },
+        "dining_table_1": {
+          "id": "dining_table_1",
+          "label": "dining_table",
+          "location": "R4",
+          "xy": [
+            3.94,
+            8.5
+          ],
+          "confidence": 0.94,
+          "state": {
+            "partially_visible": false,
+            "attributes": {}
+          },
+          "relations": [],
+          "last_seen_step": 7,
+          "status": "known",
+          "history": [
+            {
+              "event": "seen",
+              "location": "R4",
+              "xy": [
+                4.01,
+                8.6
+              ],
+              "t": 6
+            }
+          ]
+        },
+        "bed_1": {
+          "id": "bed_1",
+          "label": "bed",
+          "location": "R5",
+          "xy": [
+            0.07000000000000006,
+            9.08
+          ],
+          "confidence": 0.96,
+          "state": {
+            "partially_visible": false,
+            "attributes": {}
+          },
+          "relations": [],
+          "last_seen_step": 9,
+          "status": "known",
+          "history": [
+            {
+              "event": "seen",
+              "location": "R5",
+              "xy": [
+                -0.32999999999999996,
+                9.12
+              ],
+              "t": 8
+            }
+          ]
+        },
+        "lamp_1": {
+          "id": "lamp_1",
+          "label": "lamp",
+          "location": "R5",
+          "xy": [
+            -1.1320815280171306,
+            9.28208152801713
+          ],
+          "confidence": 0.87,
+          "state": {
+            "partially_visible": false,
+            "attributes": {}
+          },
+          "relations": [],
+          "last_seen_step": 9,
+          "status": "known",
+          "history": [
+            {
+              "event": "seen",
+              "location": "R5",
+              "xy": [
+                -1.5320815280171307,
+                9.32208152801713
+              ],
+              "t": 8
+            }
+          ]
+        }
+      }
+    },
+    "map_image": "outputs/map_first_10.png"
+  },
+  "status": "ok",
+  "note": ""
+}

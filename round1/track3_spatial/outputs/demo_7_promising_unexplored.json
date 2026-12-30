@@ -1,0 +1,13 @@
+{
+  "demo": "7_promising_unexplored",
+  "input": "end of sequence",
+  "output": [
+    {
+      "priority": 4,
+      "type": "none",
+      "reason": "All doorways have been explored and no partially visible objects remain to inspect"
+    }
+  ],
+  "status": "ok",
+  "note": ""
+}

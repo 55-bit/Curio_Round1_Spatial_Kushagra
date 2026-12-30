@@ -1,0 +1,60 @@
+{
+  "demo": "6_queries",
+  "input": "end of sequence",
+  "output": {
+    "reachable_from_R0": [
+      "R0",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5"
+    ],
+    "route_R0_to_R4": [
+      "R0",
+      "R1",
+      "R2",
+      "R4"
+    ],
+    "red_cup_last_seen": {
+      "id": "cup_1",
+      "label": "cup",
+      "attributes": {
+        "color": "red"
+      },
+      "location": "R3",
+      "xy": [
+        -3.930680250256361,
+        4.865055569961227
+      ],
+      "last_seen_step": 19,
+      "confidence": 0.97,
+      "status": "known",
+      "history": [
+        {
+          "event": "seen",
+          "location": "R4",
+          "xy": [
+            3.8116240456082724,
+            8.595642495546317
+          ],
+          "t": 6
+        },
+        {
+          "event": "missing",
+          "location": "R4",
+          "last_seen_step": 7,
+          "t": 15
+        },
+        {
+          "event": "moved",
+          "from_location": "R4",
+          "to_location": "R3",
+          "t": 19
+        }
+      ]
+    }
+  },
+  "status": "ok",
+  "note": ""
+}
